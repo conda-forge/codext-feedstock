@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: codext
-  version: "2.0.2"
+  version: "2.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/codext-${{ version }}.tar.gz
-  sha256: 5038c8f6a79fc299e3b94f27a6a48ce4f4e3260c77f0c3616393c00d921f824f
+  sha256: 83c42faf62893be43f948ee4da54404d768a4673652752c7f594467305413484
 
 build:
   number: 0
